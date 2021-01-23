@@ -11,6 +11,8 @@ Shows info about a member. Any member can use this command. If member is not pro
 
 **Aliases:** `.userinfo` `.whodat`
 
+***
+
 ### `.serverinfo`
 
 "makes me show info about the server"
