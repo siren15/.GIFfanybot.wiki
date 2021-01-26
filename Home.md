@@ -351,3 +351,33 @@ Sets up what message to send or edits current welcome message.
   **To remove a role:**
 
   `.role remove 'member(s)' 'role'`
+
+***
+### `.colourme`
+"lets you collect a preset colour role"
+
+Colourmes are identical to givemes with one difference. A user may only have one colourme at a time. Requesting the colourme that you already have will remove the colourme role you have. If you request another colourme role while still having your current one, it will be automatically removed and the new one will be assigned.
+
+**Usage:**
+
+`.colourme 'name'`
+
+Assigns or removes a colourme role. Name is the name of the colourme.
+
+`.colourme list`
+
+Lists the available colourme roles *as well as their requirements.
+
+(*wip)
+
+**Creating Colourmes: [Administrator]**
+
+`.colourme create 'name' 'role' 'requirement'` (case sensitive)
+
+Creates a colourme for users to assign to themselves. Name is the colourme name, role is the role you want it to represent and requirement is optional requirement role. **IMPORTANT: Names can't have spaces, and if the role name has spaces use "" brackets and put the role name inside them. I'll try to find some way around this but for now it's like this, so do keep in mind this will change.**
+
+**Deleting colourmes:**
+
+`.colourme delete 'name'`
+
+Deletes a colourme, name is the name of the colourme.
