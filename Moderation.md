@@ -47,4 +47,4 @@ Mass deletes given number of messages. The larger the number the slower it will 
 
 `.delete 'amount'`
 
-Aliases: purge clear clean remove
+**Aliases:** `.purge` `.clear` `.clean` `.remove`
