@@ -5,29 +5,14 @@
 ***
 
 ### Modules:
-* **Bot tools** [Admins]
+* [**Bot tools** [Admins]](https://github.com/siren15/.GIFfanybot/wiki/Bot-Tools)
 * [**User Filter** [Admins]](https://github.com/siren15/.GIFfanybot/wiki/%5BAdmins%5D-User-Filter)
-* **Chat Exporter** [Admins]
-* **Fun**
-* **General**
-* **Limbo** [Mods]
-* **Moderation** [Mods]
-* **Tags**
-* **Welcomer**
-* **Giverole**
+* [**Chat Exporter** [Admins]](https://github.com/siren15/.GIFfanybot/wiki/Chat-Exporter)
+* [**Fun**](https://github.com/siren15/.GIFfanybot/wiki/Fun)
+* [**General**](https://github.com/siren15/.GIFfanybot/wiki/General)
+* [**Giverole**](https://github.com/siren15/.GIFfanybot/wiki/Giverole)
+* [**Limbo** [Mods]](https://github.com/siren15/.GIFfanybot/wiki/Limbo)
+* [**Moderation** [Mods]](https://github.com/siren15/.GIFfanybot/wiki/Moderation)
+* [**Tags**](https://github.com/siren15/.GIFfanybot/wiki/Tags)
+* [**Welcomer**](https://github.com/siren15/.GIFfanybot/wiki/Welcomer)
 
-***
-
-## **Bot tools [Administrator]**
-   
-  **Change prefix:**
-
-  `.prefix 'prefix'`
- 
-  **Load, unload and reload modules:**
-
-  `.load 'module name'`
-
-  `.unload 'module name'`
-
-  `.reload 'module name'`
