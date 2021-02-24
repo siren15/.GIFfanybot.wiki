@@ -17,7 +17,7 @@ This section will describe how to create and edit tags, and how to delete them t
 
 **Creating tags:**
 
-`.tag create 'name' 'content'`
+`.tag create` which will start a tag creation process. Or old way which is limited and not really recommended `.tag create 'name' 'content'`
 
 This allows you to create a tag within a single message by pasting your content. Name is the tags name, content is the tags content. Tag names can't have spaces.
 
@@ -32,15 +32,3 @@ Every tag has an author. The author is the member that created the tag. Only the
 `.tag delete 'tag name'`
 
 Every tag has an author. The author is the member that created the tag. Only the author of the tag can delete it. Admins can delete any tag with `.tag adelete 'tag name'`.
-
-***
-
-**Blacklisting users from using the command:** 
-
-[Admins] Any person in the server can be added to the blacklist and won't be able to use any of the above mentioned commands.
-
-`.tag fadd 'member'` **Aliases:** `.tag filteradd` `.tag blacklist`
-
-**To remove them from the blacklist:**
-
-`.tag fremove 'member'` **Aliases:** `.tag filterremove` `.tag whitelist` `.tag filterdelete` `.tag fdelete`
