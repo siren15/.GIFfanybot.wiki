@@ -6,7 +6,6 @@
 
 ### Modules:
 * [**Bot tools** [Admins]](https://github.com/siren15/.GIFfanybot/wiki/Bot-Tools)
-
 * [**Chat Exporter** [Admins]](https://github.com/siren15/.GIFfanybot/wiki/Chat-Exporter)
 * [**Fun**](https://github.com/siren15/.GIFfanybot/wiki/Fun)
 * [**General**](https://github.com/siren15/.GIFfanybot/wiki/General)
