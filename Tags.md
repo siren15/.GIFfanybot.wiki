@@ -17,9 +17,11 @@ This section will describe how to create and edit tags, and how to delete them t
 
 **Creating tags:**
 
-`.tag create` which will start a tag creation process. Or old way which is limited and not really recommended `.tag create 'name' 'content'`
+`.tag create` which will start a tag creation process. 
 
-This allows you to create a tag within a single message by pasting your content. Name is the tags name, content is the tags content. Tag names can't have spaces.
+Or old way which is limited and not really recommended `.tag create 'name' 'content'`
+
+This allows you to create a tag within a single message by pasting your content. Name is the tags name, content is the tags content. Tag names the old way can't have spaces.
 
 **Editing tags:**
 
