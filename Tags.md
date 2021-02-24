@@ -34,3 +34,9 @@ Every tag has an author. The author is the member that created the tag. Only the
 `.tag delete 'tag name'`
 
 Every tag has an author. The author is the member that created the tag. Only the author of the tag can delete it. Admins can delete any tag with `.tag adelete 'tag name'`.
+
+**Viewing already created tags:**
+
+`.tag list`
+
+This will post the list of all tags in the server, this needs rework.
