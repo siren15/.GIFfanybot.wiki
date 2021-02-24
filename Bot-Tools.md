@@ -3,8 +3,10 @@
 
 `.prefix 'prefix'`
 
-**Load and unload modules:**
+**Load, unload and reload modules:**
 
 `.load 'module name'`
 
 `.unload 'module name'`
+
+`.reload 'module name'`
