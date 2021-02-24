@@ -6,7 +6,7 @@
 
 ### Modules:
 * [**Bot tools** [Admins]](https://github.com/siren15/.GIFfanybot/wiki/Bot-Tools)
-* [**User Filter** [Admins]](https://github.com/siren15/.GIFfanybot/wiki/%5BAdmins%5D-User-Filter)
+
 * [**Chat Exporter** [Admins]](https://github.com/siren15/.GIFfanybot/wiki/Chat-Exporter)
 * [**Fun**](https://github.com/siren15/.GIFfanybot/wiki/Fun)
 * [**General**](https://github.com/siren15/.GIFfanybot/wiki/General)
@@ -14,5 +14,6 @@
 * [**Limbo** [Mods]](https://github.com/siren15/.GIFfanybot/wiki/Limbo)
 * [**Moderation** [Mods]](https://github.com/siren15/.GIFfanybot/wiki/Moderation)
 * [**Tags**](https://github.com/siren15/.GIFfanybot/wiki/Tags)
+* [**User Filter** [Admins]](https://github.com/siren15/.GIFfanybot/wiki/%5BAdmins%5D-User-Filter)
 * [**Welcomer**](https://github.com/siren15/.GIFfanybot/wiki/Welcomer)
 
