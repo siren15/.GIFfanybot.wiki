@@ -5,8 +5,9 @@
 ***
 
 ### Modules:
-* **Bot tools** [Administrator]
-* **Chat Exporter** [Admin]
+* **Bot tools** [Admins]
+* [**User Filter** [Admins]](https://github.com/siren15/.GIFfanybot/wiki/%5BAdmins%5D-User-Filter)
+* **Chat Exporter** [Admins]
 * **Fun**
 * **General**
 * **Limbo** [Mods]
