@@ -30,3 +30,17 @@ A fun slap command, that "slaps" members. It has a cooldown and can only be used
 **Usage:**
 
 `.fact 'animal'`
+
+***
+
+### `.fakeban`
+
+"makes me yeet members"
+
+A fake ban command, that "bans" members. It has a cooldown.
+
+**Usage:**
+
+`.fakeban 'member' 'reason'`
+
+**Aliases:** `.fban` `.yeet`
