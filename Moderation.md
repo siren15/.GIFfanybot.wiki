@@ -48,3 +48,31 @@ Mass deletes given number of messages. The larger the number the slower it will 
 `.delete 'amount'`
 
 **Aliases:** `.purge` `.clear` `.clean` `.remove`
+
+
+***
+
+### `.mute`
+"makes me temporarily mute a member"
+
+This allows people with kick member perms to mute members, so they cannot type or speak. For now you have to create 'Muted' role by yourself, but I want to make a bot setup command in the future, which will cover that.
+
+**Usage:**
+
+`.mute 'member' 'time' 'time type' 'reason'`
+
+Temporarily mutes a member. Member is a guild member, time is for how long the member is gonna be muted for (just a number). Time type is if it's gonna be minutes hours or days. You can use: ['d', 'day', 'days'], ['h', 'hour', 'hours'], ['m', 'min', 'minute', 'minutes']. Reason is optional and if not inputted the reason will automatically be as "no reason given".
+
+
+***
+
+### `.unmute`
+"makes me unmute muted members"
+
+This allows people with kick member perms to unmute muted members. This command only works if the members has the 'Muted' role and is in the database. So it will only work if the member was muted with .GIFfany.
+
+**Usage:**
+
+`.unmute 'member' 'reason'`
+
+Unmutes member. Member is a guild member, reason is optional and if not inputted the reason will automatically be as "no reason given".
