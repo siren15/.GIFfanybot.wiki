@@ -76,3 +76,45 @@ This allows people with kick member perms to unmute muted members. This command 
 `.unmute 'member' 'reason'`
 
 Unmutes member. Member is a guild member, reason is optional and if not inputted the reason will automatically be as "no reason given".
+
+
+***
+
+### `.warn`
+"makes me warn members"
+
+This allows people with kick member perms to warn members.
+
+**Usage:**
+
+`.warn 'member' 'reason'`
+
+Warns a member. Member is a guild member, reason is optional and if not inputted the reason will automatically be as "no reason given". It will try to DM the member and log it into the database, if it can't DM the member it will just log it.
+
+
+***
+
+### `.warnings`
+"makes me show you members warnings"
+
+This will show you all of the warnings the member has, even if they're not in the server. 
+
+**Usage:**
+
+`.warnings 'member'`
+
+**Aliases:** `.warns`
+
+
+***
+
+### `.strikes`
+"makes me show you members strikes"
+
+This will show you all of the strikes the member has, even if they're not in the server. 
+
+**Usage:**
+
+`.strikes 'member'`
+
+**Aliases:** `.modlogs`
