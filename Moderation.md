@@ -55,7 +55,7 @@ Mass deletes given number of messages. The larger the number the slower it will 
 ### `.mute`
 "makes me temporarily mute a member"
 
-This allows people with kick member perms to mute members, so they cannot type or speak. For now you have to create 'Muted' role by yourself, but I want to make a bot setup command in the future, which will cover that.
+This allows people with kick member perms to mute members, so they cannot type or speak. When you use the command on Muted person again, it will extend the time they are muted for. For now you have to create 'Muted' role by yourself, but I want to make a bot setup command in the future, which will cover that.
 
 **Usage:**
 
